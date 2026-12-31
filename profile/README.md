@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://openislamicrepo.com"><img src="banner.png" alt="Open Islamic Repo: 7,587 works of Islamic scholarship in full text, on a shelf of leather-bound books"></a>
+  <a href="https://openislamicrepo.com"><img src="banner.png" alt="Open Islamic Repo: works of Islamic scholarship in full text, on a shelf of leather-bound books"></a>
 </p>
 
 Open Islamic Repo brings together works of Islamic scholarship that are scattered over many archives: Quranic sciences, tafsir, hadith, law, history, language, philosophy and science. Every work has a permanent ID, and every text names its source, its edition and its licence.
@@ -8,8 +8,10 @@ Open Islamic Repo brings together works of Islamic scholarship that are scattere
 
 | Repository | What it holds |
 | --- | --- |
-| [openislamicrepo](https://github.com/openislamicrepo/openislamicrepo) | The catalog and the full texts: 7,587 works in 12,090 editions |
-| [isrepo](https://github.com/openislamicrepo/isrepo) | The Rust core and the `isr` command: search, download and convert to txt, md, json or csv |
+| [openislamicrepo](https://github.com/openislamicrepo/openislamicrepo) | The catalog and the full texts: 7,864 works in 12,690 editions |
+| [isrepo](https://github.com/openislamicrepo/isrepo) | The Rust core, the `isr` command and the app: search, read, download, cite, and convert to txt, md, json or csv |
+
+There is a full copy of the texts and the catalog on [Hugging Face](https://huggingface.co/openislamicrepo), renewed after every release.
 
 ### Try it
 
@@ -21,10 +23,10 @@ npm install -g isrepo-js
 cargo install isrepo
 ```
 
-Then get the newest catalog, find a work and save it as plain text:
+Then open the library in a window, or find a work and save it as plain text:
 
 ```text
-isr update
+isr app
 isr search muwatta
 isr export 0179-malik-ibn-anas-al-muwatta -f txt
 ```
@@ -33,4 +35,6 @@ isr export 0179-malik-ibn-anas-al-muwatta -f txt
 
 Found a mistake in a title, a date or a text, or know an edition we should add? Open an issue in [openislamicrepo](https://github.com/openislamicrepo/openislamicrepo/issues) or write to info@openislamicrepo.com.
 
-The texts come from [OpenITI](https://openiti.org) and may be shared for non-commercial use under CC BY-NC-SA 4.0. The catalog is CC BY 4.0 and the code is MIT.
+The texts come from ten open archives, [listed on the site](https://openislamicrepo.com/catalog/) with their licences. Each edition keeps its own licence, and most may not be used commercially. The catalog is CC BY 4.0 and the code is MIT.
+
+Works of the rest of the world are in the sister project, [Open World Repo](https://github.com/openworldrepo).
